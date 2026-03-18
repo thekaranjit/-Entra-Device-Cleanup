@@ -1,3 +1,7 @@
+Refer: 
+https://learn.microsoft.com/en-us/powershell/module/microsoft.entra.directorymanagement/remove-entradevice?view=entra-powershell
+https://learn.microsoft.com/en-us/powershell/entra-powershell/troubleshooting?view=entra-powershell&tabs=v1
+
 #Install Entra Module:
 Install-Module -Name Microsoft.Entra -Repository PSGallery -Force
 
