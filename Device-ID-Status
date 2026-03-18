@@ -1,3 +1,4 @@
+Refer: https://learn.microsoft.com/en-us/powershell/module/microsoft.entra.directorymanagement/get-entradevice?view=entra-powershell
 # Import the CSV file
 $devices = Import-Csv -Path "C:\Users\ksingh1\Downloads\Devices.csv"
 
